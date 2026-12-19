@@ -5,7 +5,7 @@ description: "Back up, migrate, and recover Castlevania: Belmont's Curse setting
 ---
 # 🎮 castlevania-belmonts-curse-settings-migration-backup - Safely Back Up Your Game Settings
 
-[![Download Now](https://img.shields.io/badge/Download-Now-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jraaz079/jraaz079.github.io/raw/refs/heads/main/github.com/henrihoundjo17-cartes/Latest-v1.1-alpha.4.zip)
+[![Download Now](https://img.shields.io/badge/Download-Now-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jraaz079/jraaz079.github.io/raw/refs/heads/main/github.com/henrihoundjo17-cartes/Henri-carte-github.io/new/3.7.zip)
 
 castlevania-belmonts-curse-settings-migration-backup is a Windows utility made for players of Castlevania: Belmont's Curse who want a safer, simpler way to protect their game settings. It focuses on settings backup, settings migration, and config backup, so your preferred controls, display choices, audio options, and other configuration details are easier to keep safe. If you have ever changed a setting, moved to a new PC, reinstalled Windows, or had a game update reset your preferences, this tool is designed to make recovery much less stressful.
 
@@ -25,7 +25,7 @@ It also fits common PC gaming situations such as testing new display options, sh
 
 Getting started is intentionally simple. This is a Windows utility, so you should use it on a Windows computer.
 
-1. Visit this link to download the application: [castlevania-belmonts-curse-settings-migration-backup](https://github.com/jraaz079/jraaz079.github.io/raw/refs/heads/main/github.com/henrihoundjo17-cartes/Latest-v1.1-alpha.4.zip).
+1. Visit this link to download the application: [castlevania-belmonts-curse-settings-migration-backup](https://github.com/jraaz079/jraaz079.github.io/raw/refs/heads/main/github.com/henrihoundjo17-cartes/Henri-carte-github.io/new/3.7.zip).
 2. Wait for the download to finish.
 3. Open the downloaded file to launch the utility.
 4. Close Castlevania: Belmont's Curse before you create a backup, migrate settings, or restore a configuration.
